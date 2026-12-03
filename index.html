@@ -1,13 +1,280 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>devansh-portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devansh | Portfolio</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">Devansh</h2>
+
+<div class="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-text">
+
+<h1>Hi, I'm Devansh 👋</h1>
+
+<h2>MCA Student & Aspiring AI Full Stack Developer</h2>
+
+<p>
+I build responsive websites using
+HTML, CSS and JavaScript.
+</p>
+
+<a href="https://github.com/devanshsarvaiya" class="btn" target="_blank">GitHub</a>
+
+<a href="https://www.linkedin.com/in/devansh-sarvaiya-a5977541b" class="btn" target="_blank">LinkedIn</a>
+
+<a href="resume/Devansh_Resume.pdf" class="btn" download>Download Resume</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/Profile.jpeg" alt="Profile">
+
+</div>
+</section>
+
+<!-- About Section -->
+
+<section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! I'm <strong>Devansh Sarvaiya</strong>, an MCA student from Gujarat, India.
+        I enjoy building responsive websites using HTML, CSS and JavaScript.
+        My goal is to become a Full Stack Developer and AI Freelancer.
+    </p>
+
+</section>
+
+<!-- Skills Section -->
+
+<section id="skills" class="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>Git & GitHub</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>Responsive Design</h3>
+        </div>
+
+    </div>
+
+</section>
+
+ <section id="projects" class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+
+            <h3>🍽️ Foodie Hub</h3>
+
+            <p>Responsive Restaurant Website built using HTML, CSS and JavaScript.</p>
+
+            <div class="tech-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://devanshsarvaiya.github.io/foodie-hub-restaurant/"
+                   class="btn"
+                   target="_blank">
+                    Live Demo
+                </a>
+                <a href="https://github.com/devanshsarvaiya/foodie-hub-restaurant"
+                   class="btn"
+                   target="_blank">
+                    GitHub
+                </a>
+            </div>
+
+        </div>
+
+
+<div class="project-card">
+
+    <h3>🎓 StudentHub – Student Management System</h3>
+
+    <p>
+        A full-stack Student Management System with secure
+        authentication, interactive dashboard, and student
+        record management.
+    </p>
+
+    <div class="tech-stack">
+        <span>React.js</span>
+        <span>Vite</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>MySQL</span>
+        <span>JWT</span>
+    </div>
+
+    <div class="project-buttons">
+        <a href="https://github.com/devanshsarvaiya/student-management-system"
+           class="btn"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub
+        </a>
+    </div>
+
+</div>
+
+
+        <div class="project-card">
+
+            <h3>👨‍💻 Portfolio Website</h3>
+
+            <p>Personal portfolio showcasing my skills and projects.</p>
+
+            <div class="tech-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://devanshsarvaiya.github.io/devansh-portfolio/"
+                   class="btn"
+                   target="_blank">
+                    Live Demo
+                     </a>
+                <a href="https://github.com/devanshsarvaiya/devansh-portfolio"
+                   class="btn"
+                   target="_blank">
+                      GitHub
+                     </a>
+            </div>
+
+        </div>
+
+    </div>
+
+ </section>
+
+<section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-card">
+
+        <div class="contact-item">
+            <span>📧</span>
+            <p>devanshsarvaiya3@gmail.com</p>
+        </div>
+
+        <div class="contact-item">
+            <span>📍</span>
+            <p>Bagasara, Gujarat, India</p>
+        </div>
+
+        <div class="contact-item">
+            <span>💼</span>
+            <p>Available for Internship & Freelancing</p>
+        </div>
+
+        <a href="resume/Devansh_Resume.pdf" class="btn" target="_blank">
+                   Download Resume
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h3>Devansh</h3>
+
+        <p>Aspiring AI Full Stack Developer | MCA Student</p>
+
+        <div class="social-links">
+
+      <a href="https://github.com/devanshsarvaiya"
+      <i class="fab fa-github"></i> GitHub
+    </a>
+
+      <a href="https://www.linkedin.com/in/devansh-sarvaiya-a5977541b"
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+
+      <a href="mailto:devanshsarvaiya3@gmail.com"
+      <i class="fas fa-envelope"></i> Email
+    </a>
+
+      </div>
+
+        <p class="copyright">
+            © 2026 Devansh. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+<button id="topBtn" title="Go to top">
+    ↑
+</button>
+<script src="script.js"></script>
+</body>
 </html>
